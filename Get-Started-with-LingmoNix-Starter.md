@@ -1,5 +1,5 @@
 ## Installation Guide   
-The 2nd Gen of LingmoOS "Yaksha" ( LingmoNix 2 ) is now rebuilt as the set of **configurations **and **optional dotfiles. **   
+The 2nd Gen of LingmoOS "Yaksha" ( LingmoNix 2 ) is now rebuilt as the set of **configurations** and **optional dotfiles**.   
 There're 2 methods to install LingmoOS through NixOS.   
 1. Installing as single boot   
     - Prepare a 4GB bootable device and a host with at least 64GB storage. The version of the NixOS you used is better up from 22.11   
