@@ -9,7 +9,7 @@ There're 2 methods to install LingmoOS through NixOS.
       ```bash
       sudo systemctl start wpa_supplicant
       ```
-    - Run `wpa\_cli`  to enter the network manager cli environment, then connect your wireless network.
+    - Run `wpa_cli`  to enter the network manager cli environment, then connect your wireless network.
       > Caution:    
       > For server users / users who use a machine which using ethernet: If the machine connects an ethernet, just check whether the device has been activated through ip link .   
       >    
