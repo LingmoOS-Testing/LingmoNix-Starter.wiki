@@ -46,17 +46,20 @@ Run this command to switch the dotfiles:
 ```
 just dotfiles switch
 ```
+
 ### Vim   
 Source: [amix/vimrc](http://github.com/amix/vimrc)   
 <img width="1440" alt="demoim" src="https://github.com/user-attachments/assets/02d14d3a-56ad-4ce5-b334-0abc843c9fe8" />   
+
 ### Neovim   
 Source: Lazyvim   
+
 ### CutefishDE   
 Source: [p3psi-boo/nix-cutefish](https://github.com/p3psi-boo)   
-> Caution:    
+> Caution:
+> Now is the experimental features that has been enabled in LingmoNix. 
+> It's *Optional* in **Yaksha** and only for LingmoNix General now.   
 
-Now is the experimental features that has been enabled in LingmoNix. 
-It's *Optional* in **Yaksha** and only for LingmoNix General now.   
 ### Hyprland   
 Source: [XNM1](https://github.com/XNM1/linux-nixos-hyprland-config-dotfiles)'s dotfiles   
 ![screenshot-4](https://github.com/user-attachments/assets/aee70acb-ae5d-46e1-bea4-4a60f5bf2053)   
@@ -66,11 +69,13 @@ In LingmoNix 2 "Yaksha", the Hyprland WM now can be enabled in `configuration.ni
 and   
 `{ programs.hyprland.enable = true; }`    
 Check the NixOS Option about Hyprland at the site *[NixOS Search - Option - hypr](https://search.nixos.org/options?channel=24.11&from=0&size=50&sort=relevance&type=packages&query=hypr)*   
+
 ### Just   
 Source: [LingmoNix/Justfile](https://github.com/LingmoOS-Testing/LingmoNix/blob/main/Justfile)   
 > Caution:   
 > Just is a command runner, and you need to install just  to use this file to simplify the commands.   
 > In LingmoNix 2, Justfile has **rm**ed the unused command `yaksha-ci` for the "full system upgrade".   
+
 ## System Upgrade   
 - Run the command to pull the latest source code of the repository:   
    
