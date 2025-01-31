@@ -17,7 +17,7 @@ There're 2 methods to install LingmoOS through NixOS.
     - Run the command below:   
    
       ```bash
-      curl https://lingmoos-testing.github.io/LingmoNix-Starter/ | bash
+      curl https://lingmoos-testing.github.io/LingmoNix-Starter/ > install.sh && sudo bash install.sh
       ```
 
     - PS. If the command above did not work, then run this command below:   
